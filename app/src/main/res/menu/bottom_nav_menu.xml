@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <item
+        android:id="@+id/homeFragment"
+        android:icon="@android:drawable/ic_menu_today"
+        android:title="Home" />
+    <item
+        android:id="@+id/mapsFragment"
+        android:icon="@android:drawable/ic_dialog_map"
+        android:title="Map" />
+    <item
+        android:id="@+id/ecoStatsFragment"
+        android:icon="@android:drawable/ic_menu_sort_by_size"
+        android:title="Eco Stats" />
+    <item
+        android:id="@+id/buddyFragment"
+        android:icon="@android:drawable/ic_menu_myplaces"
+        android:title="Buddies" />
+    <item
+        android:id="@+id/profileFragment"
+        android:icon="@android:drawable/ic_menu_edit"
+        android:title="Profile" />
+</menu>
